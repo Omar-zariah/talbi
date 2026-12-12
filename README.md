@@ -1,0 +1,5 @@
+# Talbi Dental — Arabic RTL website concept
+Open index.html or serve this folder with any static host. No build step. CSS and JS are local; optional Google Fonts are remote, with fallback fonts. No font files distributed. Custom SVG illustrations are original concept art, not images of the doctor or clinic.
+
+Unofficial private pitch demo, marked noindex. Verify Arabic spelling of name, clinical services, contact details, branding, permissions, and Moroccan dental professional advertising/privacy requirements before any publication. No reviews, unverified credentials, opening hours, or specific service promises are included. Public listing: https://doctopus.ma/rendez-vous/dentiste/nador/cabinet/centre-de-chirurgie-dentaire-dr-mohamed-talbi-chirurgien-den-243186 ; https://dentistepro.ma/dentiste/nador/mohamed-talbi . Phone from public business listing +212668133899. No data is collected, stored, or submitted. Appointment form builds copyable text locally and provides a call link. No live appointments. Contact clinic directly to confirm availability. 
+# talbi
